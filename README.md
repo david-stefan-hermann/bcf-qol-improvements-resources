@@ -1,6 +1,6 @@
 # BCF QOL Improvements Resources
 
-A resource pack for Minecraft 26.3 that draws the **armored elytra** of the BCF QOL Improvements data pack: a player
+A resource pack for Minecraft 26.4.1 that draws the **armored elytra** of the BCF QOL Improvements data pack: a player
 wearing one shows the chestplate and the elytra wings at the same time, with the chestplate's trim and dye.
 
 ![Armor stands wearing armored elytra: dyed leather, diamond with a gold trim, and the wings seen from behind](docs/armored-elytra.png)
@@ -12,7 +12,7 @@ no trim textures for wings, so the pack adds empty ones: the trim shows on the c
 
 ## Download
 
-Get `bcfqolimprovements-resources-<version>.zip` from the [releases](../../releases). On a server, put its download
+Get `bcfqolimprovements-resources-<version>+26.4.1.zip` from the [releases](../../releases). On a server, put its download
 URL and SHA-1 into `server.properties` (`resource-pack`, `resource-pack-sha1`) and every player gets it when joining.
 Players can also add it themselves under Options → Resource Packs.
 
